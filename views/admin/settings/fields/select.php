@@ -10,3 +10,6 @@ $selectedOption = $value;
 		<option value="<?php echo esc_attr($key); ?>" <?php selected($selected); ?>><?php echo esc_html($value); ?></option>
 	<?php endforeach; ?>
 </select>
+<?php if (!empty($description)) : ?>
+	<p><?php echo $description; ?></p>
+<?php endif; ?>
