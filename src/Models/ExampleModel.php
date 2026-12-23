@@ -11,9 +11,9 @@ class ExampleModel extends Base
 	/**
 	 * Constructor.
 	 *
-	 * @param	Model	$queryBuilder	Query builder instance.
+	 * How to use this class: `$exampleModel = new ExampleModel(fdtbwpb()->model());`
 	 *
-	 * @example	`$exampleModel = new ExampleModel(fdtbwpb()->model());`
+	 * @param	Model	$queryBuilder	Query builder instance.
 	 */
 	public function __construct(Model $queryBuilder)
 	{

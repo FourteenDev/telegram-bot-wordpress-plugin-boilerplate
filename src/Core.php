@@ -241,9 +241,11 @@ class Core
 	/**
 	 * Returns logger instance.
 	 *
-	 * @return	Logger
+	 * How to call this method: `fdtbwpb()->logger()->log(\TelegramPluginBoilerplate\Services\Logging\Logger::ERROR, 'test');`
 	 *
-	 * @example	`fdtbwpb()->logger()->log(\TelegramPluginBoilerplate\Services\Logging\Logger::ERROR, 'test');`
+	 * Or a shorter version: `fdtbwpb()->logger()->error('test');`
+	 *
+	 * @return	Logger
 	 */
 	public function logger(): Logger
 	{
