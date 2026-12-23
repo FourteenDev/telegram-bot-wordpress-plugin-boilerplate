@@ -10,7 +10,7 @@ use TelegramPluginBoilerplate\Telegram\ExtendedClasses\Telegram;
 
 class GetMessagePolling extends BaseEndpoint
 {
-	public string $namespace = 'fdtbwpb/v1/';
+	public string $namespace = 'fdtbwpb/v1';
 	public string $route     = 'get-message-polling';
 	public string $method    = 'GET';
 

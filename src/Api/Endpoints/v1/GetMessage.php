@@ -9,7 +9,7 @@ use TelegramPluginBoilerplate\Telegram\ExtendedClasses\Telegram;
 
 class GetMessage extends BaseEndpoint
 {
-	public string $namespace = 'fdtbwpb/v1/';
+	public string $namespace = 'fdtbwpb/v1';
 	public string $route     = 'get-message';
 	public string $method    = 'POST';
 
