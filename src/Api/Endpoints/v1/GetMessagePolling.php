@@ -1,6 +1,6 @@
 <?php
 
-namespace TelegramPluginBoilerplate\Api\Endpoints;
+namespace TelegramPluginBoilerplate\Api\Endpoints\v1;
 
 use Longman\TelegramBot\Entities\ServerResponse;
 use Longman\TelegramBot\TelegramLog;
