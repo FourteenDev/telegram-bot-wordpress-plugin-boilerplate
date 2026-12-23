@@ -1,7 +1,7 @@
 === Telegram Bot WordPress Plugin Boilerplate ===
 Contributors: FourteenDev, Koorosh14
 Tags: boilerplate, wordpress-plugin, starter, telegram-bot
-Stable tag: 3.4.0
+Stable tag: 3.5.0
 Requires at least: 5.5
 Tested up to: 7.2
 Requires PHP: 8.0
@@ -108,5 +108,5 @@ See the full changelog: [CHANGELOG.md](https://github.com/FourteenDev/telegram-b
 
 == Upgrade Notice ==
 
-= 3.4.0 =
+= 3.5.0 =
 Update to the latest boilerplate version.

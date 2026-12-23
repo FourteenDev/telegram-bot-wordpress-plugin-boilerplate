@@ -11,6 +11,20 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ### Fixed
 ### Security
 
+## [v3.5.0] - 2026-12-23
+### ❗ BREAKING ❗
+- Moved both API endpoint classes to the `src/Api/Endpoints/v1/` path.
+### Added
+- Added a sample `readme.txt`.
+- Added a sample `uninstall.php`.
+- Added placeholder support for input fields in settings.
+- Added description support for select fields in settings.
+- Added minimum required PHP and WordPress versions to plugin's header comment.
+### Changed
+- Removed the incorrect `@example` tag usages in PHPDocs.
+### Fixed
+- Fixed "Namespace must not start or end with a slash" PHP notice.
+
 ## [v3.4.0] - 2026-11-02
 ### ❗ BREAKING ❗
 - Changed the main `FDTBWPB()` method's name to lowercase (`fdtbwpb()`).
@@ -134,7 +148,8 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 - Added proxy (middleman server) support.
 - Added this changelog file.
 
-[Unreleased]: https://GitHub.com/FourteenDev/telegram-bot-wordpress-plugin-boilerplate/compare/v3.4.0...main
+[Unreleased]: https://GitHub.com/FourteenDev/telegram-bot-wordpress-plugin-boilerplate/compare/v3.5.0...main
+[v3.5.0]: https://GitHub.com/FourteenDev/telegram-bot-wordpress-plugin-boilerplate/releases/tag/v3.5.0
 [v3.4.0]: https://GitHub.com/FourteenDev/telegram-bot-wordpress-plugin-boilerplate/releases/tag/v3.4.0
 [v3.3.0]: https://GitHub.com/FourteenDev/telegram-bot-wordpress-plugin-boilerplate/releases/tag/v3.3.0
 [v3.2.0]: https://GitHub.com/FourteenDev/telegram-bot-wordpress-plugin-boilerplate/releases/tag/v3.2.0

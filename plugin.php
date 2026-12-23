@@ -4,7 +4,7 @@
  * Plugin Name:       Telegram Bot WordPress Plugin Boilerplate
  * Plugin URI:        https://GitHub.com/FourteenDev/telegram-bot-wordpress-plugin-boilerplate
  * Description:       A boilerplate plugin for connecting a Telegram bot to your WordPress website.
- * Version: 	      3.4.0
+ * Version: 	      3.5.0
  * Requires at least: 5.5
  * Requires PHP:      8.0
  * Author:            Fourteen Development
@@ -20,7 +20,7 @@ use TelegramPluginBoilerplate\Core;
 
 if (!defined('ABSPATH')) return;
 
-define('FDTBWPB_VERSION', '3.4.0');
+define('FDTBWPB_VERSION', '3.5.0');
 define('FDTBWPB_FILE', __FILE__);
 define('FDTBWPB_URL', plugin_dir_url(FDTBWPB_FILE));
 define('FDTBWPB_DIR', plugin_dir_path(FDTBWPB_FILE));
