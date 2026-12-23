@@ -65,6 +65,10 @@ class SecondMenu extends Base
 				'section' => 'general',
 				'type'    => 'text',
 				'default' => 'Hello',
+				'args'    => [
+					'description' => esc_html__('Example description.', 'telegram-plugin-boilerplate'),
+					'placeholder' => esc_html__('Placeholder', 'telegram-plugin-boilerplate'),
+				],
 			],
 			'test_field_second'    => [
 				'id'      => 'test_field_second',
