@@ -9,7 +9,7 @@ Libraries used: [PHP Telegram Bot](https://GitHub.com/php-telegram-bot/core)
 ## Requirements
 
 - **PHP**: 8.0 or higher
-- **WordPress**: 5.0 or higher
+- **WordPress**: 5.5 or higher
 - **Composer**: For dependency management
 
 ## Installation
